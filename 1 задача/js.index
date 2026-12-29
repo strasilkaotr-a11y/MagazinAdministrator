@@ -1,0 +1,17 @@
+let pers = "Vlad";
+let balance = "100";
+
+if (pers === "admin") {
+    console.log("Администратор");
+} else {
+    console.log("Гость");
+}
+
+if (balance > 1000) {
+    console.log("Постоянный покупатель");
+} else if (balance > 5000) {
+    console.log("Вип-клиент");
+}
+
+console.log(pers);
+console.log(balance);
